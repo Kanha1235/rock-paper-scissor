@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+        rel="stylesheet"
+    />
+
+    <title>Rock-paper-scissor</title>
+    <link rel="stylesheet" href="style.css">
+     
+  </head>
+  <body>
+    <div class="container">
+        <div class="game_header">
+            <div class="word_mark">
+                <p class="word_mark_text">PAPER</p>
+                <p class="word_mark_text">ROCK</p>
+                <p class="word_mark_text">SCISSORS</p>
+            </div>
+            <div class="score_board">
+                <div class="computer_score">
+                    <div class="score_title_container">
+                        <p class="word_mark_score">COMPUTER</p>
+                        <p class="word_mark_score">SCORE</p>
+                    </div>
+                    <h1 class="score" id="computer_score">0</h1>
+                </div>
+                <div class="user_score">
+                    <div class="score_title_container">
+                        <p class="word_mark_score">YOUR</p>
+                        <p class="word_mark_score">SCORE</p>
+                    </div>
+                    <h1 class="score" id="user_score">0</h1>
+                </div>
+            </div>
+        </div>
+        <div class="play_ground">
+            <div class="bridge">
+                <div class="circle rock rock_position" data-userChose="rock">
+                    <img src="rock_sign.png" alt="rock sign">
+                </div>
+                <div class="circle scissor scissor_position" data-userChose="scissor">
+                    <img src="scissor_sign.png" alt="scissor sign">
+                </div>
+            </div>
+            <div class="bridge left_tilt">
+                 
+            </div>
+            <div class="bridge right_tilt">
+                <div class="circle paper paper_position" data-userChose="paper">
+                    <img src="paper_sign.png" alt="paper sign">
+                </div>
+            </div>
+        </div>
+        <div class="show_result">
+            <div class="choice user_choice">
+                <p class="who_picked">YOU PICKED</p>
+                <div class="big_circle user_circle">
+                    <img src="" alt="" id="user_circle_image">
+                </div>
+            </div>
+            <div class="winner_announcement">
+                <p class="win_or_loss">YOU WON</p>
+                <p class="against_pc">AGAINST PC</p>
+                <button class="play_again_button" id = "play_again_button">PLAY&nbsp;AGAIN</button>
+            </div>
+            <div class="choice pc_choice">
+                <p class="who_picked">PC PICKED</p>
+                <div class="big_circle pc_circle">
+                    <img src="" alt="" id="pc_circle_image">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hurray_page">
+        <div class="trophy_container">
+            <img src="hurray_trophy.png" alt="hurray_trophy_image" class="trophy_image">
+        </div>
+        <h1 class="heading">HURRAY!!</h1>
+        <p class="game_win_message">YOU WON THE GAME</p>
+        <button class="play_again_button hurray_play_again_button" id="hurray_page_play_again_button">PLAY AGAIN</button>
+    </div>
+    <div class="rules_box">
+        <h2 class="rules-title">Game Rules</h2>
+        <ul class="rules_list" type="none" >
+            <li class="list_item"><div class="square"></div><span class="list_item_content">Rock beats scissors, scissors beat paper, and paper beats rock.</span></li>
+            <li class="list_item"><div class="square"></div><span class="list_item_content">Agree ahead of time whether you'll count off "rock, paper, scissors" or shoot on just "rock, paper, scissors."</span></li>
+            <li class="list_item"><div class="square"></div><span class="list_item_content">Use rock, paper, scissors to settle minor decisions or simply play the game for fun.</span></li>
+            <li class="list_item"><div class="square"></div><span class="list_item_content">If both players lay down the same hand, each player lays down another hand.</span></li>
+        </ul>
+        <div class="close_button">
+            <div class="cross cross_line_1"></div>
+            <div class="cross cross_line_2"></div>
+        </div>
+    </div>
+    <div class="fixed_buttons">
+        <button class="fixed_button rules_button">RULES</button>
+        <button class="fixed_button next_button">NEXT</button>
+    </div>
+    <script src="script.js">
+        
+    </script>   
+  </body>
+</html>
