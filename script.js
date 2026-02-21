@@ -36,9 +36,9 @@ showUserScore.innerText = scores.userScore;
 //  PLAY GROUND -------------------------------------
 const gestureList = ["rock","scissor","paper"];
 const gestureImagePaths = {
-    rock:"./rock_sign.png",
-    scissor:"./scissor_sign.png",
-    paper:"./paper_sign.png"
+    rock:"./assets/rock_sign.png",
+    scissor:"./assets/scissor_sign.png",
+    paper:"./assets/paper_sign.png"
 }
 
 

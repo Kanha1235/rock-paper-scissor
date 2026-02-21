@@ -252,7 +252,7 @@ body{
     margin-top: 60px;
     width: 504px;
     height: 297px;
-    background: url("hurray_stars.png");
+    background: url("./assets/hurray_stars.png");
     display: flex;
     align-items: end;
     justify-content: center;
